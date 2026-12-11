@@ -153,7 +153,12 @@
     const state = {
       castData: null,
       scriptData: null,
-      selected: {},
+      selected: {
+        lily: "lily_B",
+        mom: "mom_C",
+        halmoni: "halmoni_B",
+        tiger: "tiger_C",
+      },
       audioCtx: null,
       currentSrc: null,
       tigerFx: true,
@@ -369,6 +374,7 @@
       state.castData = await cRes.json();
       state.scriptData = await sRes.json();
       await renderAudition();
+      updateCastSummary();
       renderScript();
     }
     init();

@@ -45,6 +45,21 @@
           "id": "sam_C",
           "label": "후보 C — 허스키하고 덤덤하지만 따뜻한 속내",
           "voice_design": "A slightly husky, grounded 17-year-old girl voice, deadpan and guarded on the surface with a warm undertone."
+        },
+        {
+          "id": "sam_D",
+          "label": "후보 D (NEW 저음) — 딥 알토 · 쿨하고 시크한 저음 여성",
+          "voice_design": "A deep alto, low-pitched 17-year-old American teenage girl voice, cool, dry, effortlessly sarcastic with rich dark vocal resonance and calm deadpan delivery."
+        },
+        {
+          "id": "sam_E",
+          "label": "후보 E (NEW 저음) — 매우 낮은 스모키·허스키 콘트랄토",
+          "voice_design": "A very low-pitched, smoky, husky female contralto voice in her late teens, moody and guarded with a gritty, resonant chest voice and sharp emotional restraint."
+        },
+        {
+          "id": "sam_F",
+          "label": "후보 F (NEW 저음) — 묵직하고 깊이 있는 따뜻한 저음 여성",
+          "voice_design": "A rich, deep, grounded low-register young woman voice, warm-dark contralto timbre, slightly weary and protective underneath a blunt teenage exterior."
         }
       ]
     },
