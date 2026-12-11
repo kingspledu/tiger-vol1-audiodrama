@@ -244,6 +244,15 @@
     async function renderAudition() {
       const grid = document.getElementById("auditionGrid");
       grid.innerHTML = "";
+      if (!state.castData.characters || state.castData.characters.length === 0) {
+        grid.innerHTML = `
+          <div class="char-card" style="text-align:center; padding:34px 20px;">
+            <h2 style="margin:0 0 10px; color:#6ee7b7;">✅ 전체 8인 성우 캐스팅이 모두 완료되었습니다!</h2>
+            <p style="color:var(--muted); margin:0 0 18px;">확정된 모든 성우의 마스터 음성과 AI 참조용 설정은 리딩 웹사이트의 <b>성우 일관성 바이블</b>에 저장되어 있습니다.</p>
+            <a href="https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/" class="tab-btn active" style="text-decoration:none; display:inline-block;">🎙️ 성우 일관성 바이블 열기 ↗</a>
+          </div>`;
+        return;
+      }
 
       // Check which audition wavs exist
       const checks = [];
