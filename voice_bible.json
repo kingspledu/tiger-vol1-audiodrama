@@ -1,0 +1,31 @@
+{
+  "project": "When You Trap a Tiger — Volume 1",
+  "status": "LOCKED",
+  "cast": {
+    "Lily": {
+      "candidate_id": "lily_B",
+      "ref_audio_url": "https://kingspledu.github.io/tiger-vol1-audiodrama/audition_wavs/lily_B.wav",
+      "ref_text": "I can turn invisible. It's a superpower, or at least a secret power. Heroes are the stars who save the day. I just—disappear."
+    },
+    "Sam": {
+      "candidate_id": "sam_D",
+      "ref_audio_url": "https://kingspledu.github.io/tiger-vol1-audiodrama/audition_wavs/sam_D.wav",
+      "ref_text": "Just because you randomly decided that you want to see Halmoni more, that doesn't mean we want to uproot our entire lives. I had plans this summer."
+    },
+    "Mom": {
+      "candidate_id": "mom_C",
+      "ref_audio_url": "https://kingspledu.github.io/tiger-vol1-audiodrama/audition_wavs/mom_C.wav",
+      "ref_text": "Girls, both of you, please. I need to focus on driving for a moment. Hang in there. We'll be at Halmoni's soon."
+    },
+    "Halmoni": {
+      "candidate_id": "halmoni_B",
+      "ref_audio_url": "https://kingspledu.github.io/tiger-vol1-audiodrama/audition_wavs/halmoni_B.wav",
+      "ref_text": "Come closer, Lily-ya. Every story has teeth, and every tiger remembers the promises we try to forget."
+    },
+    "Tiger": {
+      "candidate_id": "tiger_C",
+      "ref_audio_url": "https://kingspledu.github.io/tiger-vol1-audiodrama/audition_wavs/tiger_C.wav",
+      "ref_text": "You see me, little girl. Most mortals look right through magic, yet here you stand. Shall we make a deal?"
+    }
+  }
+}
