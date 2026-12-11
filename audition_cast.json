@@ -1,134 +1,74 @@
 {
-  "project": "When You Trap a Tiger — Volume 1 (Full-Cast Audio Drama)",
+  "project": "When You Trap a Tiger — 미확정 조연 성우 오디션 (Remaining Roles Only)",
   "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "locked_bible_url": "https://kingspledu.github.io/when-you-trap-a-tiger-story-reader/voice-consistency/",
   "characters": [
     {
-      "id": "lily",
-      "name": "Lily (주인공 / 1인칭 나레이터)",
-      "role": "12세 소녀 · 내성적이고 섬세하지만 상상력과 관찰력이 풍부한 화자",
-      "audition_line": "I can turn invisible. It's a superpower, or at least a secret power. Heroes are the stars who save the day. I just—disappear.",
+      "id": "hospital_nurse",
+      "name": "Hospital Nurse (병원 간호사 · Ch 41, 42)",
+      "role": "조용한 병실에서 할머니와 가족을 따뜻하고 침착하게 안내하는 간호사 (7발화)",
+      "audition_line": "She's resting comfortably right now. You can sit beside her and talk softly as long as you need.",
       "candidates": [
         {
-          "id": "lily_A",
-          "label": "후보 A — 차분하고 따뜻한 동화풍 12세 소녀",
-          "voice_design": "A gentle, thoughtful 12-year-old American girl voice with a warm, clear, slightly soft tone, natural storybook narrator cadence, intimate and sincere."
+          "id": "nurse_A",
+          "label": "후보 A — 차분하고 따뜻한 35세 간호사",
+          "voice_design": "A calm, compassionate, professional 35-year-old female hospital nurse voice, soft and reassuring bedside manner, clear and gentle."
         },
         {
-          "id": "lily_B",
-          "label": "후보 B — 조용하고 수줍은 몽환적 12세 소녀",
-          "voice_design": "A quiet, shy, introspective 12-year-old girl voice, slightly breathy and delicate, speaking softly as if sharing a secret."
+          "id": "nurse_B",
+          "label": "후보 B — 포근한 중저음 45세 간호사",
+          "voice_design": "A warm, kind-hearted 45-year-old female nurse voice with a gentle, soothing low-mid tone and comforting calm pacing."
         },
         {
-          "id": "lily_C",
-          "label": "후보 C — 또렷하고 감정 표현이 풍부한 12세 소녀",
-          "voice_design": "A clear, expressive, bright-yet-sensitive 12-year-old girl voice, articulate English audiobook narration with subtle emotional warmth."
+          "id": "nurse_C",
+          "label": "후보 C — 또렷하고 정중한 30세 간호사",
+          "voice_design": "A crisp, attentive, polite 30-year-old female nurse voice, quiet clinical poise with genuine kindness."
         }
       ]
     },
     {
-      "id": "sam",
-      "name": "Sam (언니)",
-      "role": "10대 중후반 언니 · 시니컬하고 거칠게 말하지만 속이 깊은 캐릭터",
-      "audition_line": "Just because you randomly decided that you want to see Halmoni more, that doesn't mean we want to uproot our entire lives. I had plans this summer.",
+      "id": "joe",
+      "name": "Joe (조 · Ch 46)",
+      "role": "할머니와 마을을 오래 지켜온 따뜻하고 소박한 동네 이웃 (6발화)",
+      "audition_line": "Your grandmother always spoke so proudly of you, Lily. This whole town is here for you whenever you need a hand.",
       "candidates": [
         {
-          "id": "sam_A",
-          "label": "후보 A — 쿨하고 시니컬한 16세 언니",
-          "voice_design": "A dry, cool, slightly sarcastic 16-year-old American teenage girl voice, relaxed low-mid pitch, crisp modern delivery with subtle teenage attitude."
+          "id": "joe_A",
+          "label": "후보 A — 따뜻한 55세 이웃 바리톤",
+          "voice_design": "A warm, friendly, slightly gruff 55-year-old small-town American man voice, kind-hearted baritone, unhurried with genuine community warmth."
         },
         {
-          "id": "sam_B",
-          "label": "후보 B — 날카롭고 반항기 있는 10대 목소리",
-          "voice_design": "A sharp, defensive, edgy 17-year-old teenage girl voice, fast-paced and slightly exasperated, intense emotional edge."
+          "id": "joe_B",
+          "label": "후보 B — 온화한 62세 할아버지 느낌",
+          "voice_design": "A gentle, grandfatherly 62-year-old man voice with a soft resonant low tone, slow comforting cadence and heartfelt sincerity."
         },
         {
-          "id": "sam_C",
-          "label": "후보 C — 허스키하고 덤덤하지만 따뜻한 속내",
-          "voice_design": "A slightly husky, grounded 17-year-old girl voice, deadpan and guarded on the surface with a warm undertone."
-        },
-        {
-          "id": "sam_D",
-          "label": "후보 D (NEW 저음) — 딥 알토 · 쿨하고 시크한 저음 여성",
-          "voice_design": "A deep alto, low-pitched 17-year-old American teenage girl voice, cool, dry, effortlessly sarcastic with rich dark vocal resonance and calm deadpan delivery."
-        },
-        {
-          "id": "sam_E",
-          "label": "후보 E (NEW 저음) — 매우 낮은 스모키·허스키 콘트랄토",
-          "voice_design": "A very low-pitched, smoky, husky female contralto voice in her late teens, moody and guarded with a gritty, resonant chest voice and sharp emotional restraint."
-        },
-        {
-          "id": "sam_F",
-          "label": "후보 F (NEW 저음) — 묵직하고 깊이 있는 따뜻한 저음 여성",
-          "voice_design": "A rich, deep, grounded low-register young woman voice, warm-dark contralto timbre, slightly weary and protective underneath a blunt teenage exterior."
+          "id": "joe_C",
+          "label": "후보 C — 편안하고 담백한 48세 남성",
+          "voice_design": "An easygoing, steady 48-year-old man voice, warm mid-baritone, natural down-to-earth neighborly delivery."
         }
       ]
     },
     {
-      "id": "mom",
-      "name": "Mom (엄마)",
-      "role": "40대 엄마 · 아빠를 잃은 뒤 두 딸을 챙기며 애쓰는 현실적이고 따뜻한 목소리",
-      "audition_line": "Girls, both of you, please. I need to focus on driving for a moment. Hang in there. We'll be at Halmoni's soon.",
+      "id": "ricky",
+      "name": "Ricky (리키 · Ch 46)",
+      "role": "Lily의 곁을 든든하게 지켜주는 다정하고 진심 어린 12세 친구 (5발화)",
+      "audition_line": "Hey, Lily! I saved you a seat. Whenever you want to talk—or even if you just want to sit quietly—I'm right here.",
       "candidates": [
         {
-          "id": "mom_A",
-          "label": "후보 A — 따뜻하지만 피로가 묻어나는 40대 엄마",
-          "voice_design": "A warm, caring 42-year-old American woman voice, slightly tired and stretched thin, grounded mid-low tone with natural maternal tenderness."
+          "id": "ricky_A",
+          "label": "후보 A — 밝고 진심 어린 12세 소년",
+          "voice_design": "A bright, earnest, friendly 12-year-old American boy voice, upbeat and warm with natural youthful energy and sincerity."
         },
         {
-          "id": "mom_B",
-          "label": "후보 B — 단호하고 또렷한 현실주의 엄마",
-          "voice_design": "A crisp, composed, practical 40-year-old mother voice, clear articulation, firm yet loving."
+          "id": "ricky_B",
+          "label": "후보 B — 차분하고 다정한 12세 소년",
+          "voice_design": "A gentle, thoughtful, slightly shy 12-year-old boy voice, soft-spoken and loyal with warm empathetic cadence."
         },
         {
-          "id": "mom_C",
-          "label": "후보 C — 부드럽고 포근한 위로형 엄마",
-          "voice_design": "A soft, gentle, soothing 40-year-old woman voice, calm pacing and comforting warmth."
-        }
-      ]
-    },
-    {
-      "id": "halmoni",
-      "name": "Halmoni (할머니)",
-      "role": "한국인 할머니 · 옛이야기를 들려주는 따뜻하고 신비로운 노년 여성",
-      "audition_line": "Come closer, Lily-ya. Every story has teeth, and every tiger remembers the promises we try to forget.",
-      "candidates": [
-        {
-          "id": "halmoni_A",
-          "label": "후보 A — 따뜻하고 신비로운 한국계 할머니 이야기꾼",
-          "voice_design": "A warm, gentle, wise 75-year-old Korean-American grandmother voice speaking English with a soft, natural Korean accent, slow storytelling cadence and deep affection."
-        },
-        {
-          "id": "halmoni_B",
-          "label": "후보 B — 살짝 쉰 듯한 깊은 여운의 노년 여성",
-          "voice_design": "A soft, slightly raspy, tender elderly grandmother voice in her late 70s, calm and mystical, speaking gently with quiet wisdom."
-        },
-        {
-          "id": "halmoni_C",
-          "label": "후보 C — 다정하고 온화한 미소가 느껴지는 할머니",
-          "voice_design": "A kindly, cheerful, affectionate 70-year-old grandmother voice with gentle warmth and clear, unhurried English phrasing."
-        }
-      ]
-    },
-    {
-      "id": "tiger",
-      "name": "Tiger (호랑이)",
-      "role": "설화 속에서 걸어 나온 거대하고 신비로운 호랑이 (웹 리버브/저음 보강 테스트 가능)",
-      "audition_line": "You see me, little girl. Most mortals look right through magic, yet here you stand. Shall we make a deal?",
-      "candidates": [
-        {
-          "id": "tiger_A",
-          "label": "후보 A — 깊고 장엄한 고대 설화 바리톤",
-          "voice_design": "A deep, resonant, ancient mythical baritone voice, slow and majestic, calm yet subtly dangerous, like a legendary spirit speaking in a dark forest."
-        },
-        {
-          "id": "tiger_B",
-          "label": "후보 B — 낮게 울리는 카리스마·위압감 보이스",
-          "voice_design": "A low, rumbling, commanding bass-baritone voice with rich gravelly texture, deliberate pauses, powerful and awe-inspiring."
-        },
-        {
-          "id": "tiger_C",
-          "label": "후보 C — 부드럽지만 소름 돋는 최면형 중저음",
-          "voice_design": "A velvet-smooth, hypnotic, eerie deep voice, silky and unhurried, carrying an ancient playful menace."
+          "id": "ricky_C",
+          "label": "후보 C — 활기차고 또렷한 13세 소년",
+          "voice_design": "A cheerful, energetic, clear 13-year-old boy voice, lively friendly tone with genuine care."
         }
       ]
     }
